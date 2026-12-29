@@ -1,0 +1,73 @@
+{
+  "name": "NEO Store",
+  "short_name": "NEO Store",
+  "description": "Video games, consoles and gaming gear in Irbid.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#7a1a7a",
+  "theme_color": "#7a1a7a",
+  "categories": [
+    "shopping"
+  ],
+  "icons": [
+    {
+      "src": "assets/brand/app-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/brand/app-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/brand/app-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Offers",
+      "url": "./#/offers",
+      "icons": [
+        {
+          "src": "assets/brand/app-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "Shop",
+      "url": "./#/shop",
+      "icons": [
+        {
+          "src": "assets/brand/app-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "Bag",
+      "url": "./#/bag",
+      "icons": [
+        {
+          "src": "assets/brand/app-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    }
+  ]
+}
